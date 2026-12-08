@@ -82,7 +82,3 @@ Software Engineering student at the University of Engineering and Technology, La
 
 - GitHub: [@AbdulArhamZahid](https://github.com/AbdulArhamZahid)
 - LinkedIn: [@Abdul Arham Zahid](https://www.linkedin.com/in/abdularhamzahid/)
-=======
-# eTask
-A simple todo management application built with React
->>>>>>> ccca142b7509680b8b774abb8b2c1107e8f6abf6
