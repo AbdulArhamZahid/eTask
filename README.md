@@ -36,7 +36,7 @@ Follow these steps to run eTask on your computer.
 1. Clone the repository:
 
    ```bash
-   git clone <YOUR_GITHUB_REPOSITORY_URL>
+   git clone https://github.com/AbdulArhamZahid/eTask
    ```
 
 2. Open the project folder:
