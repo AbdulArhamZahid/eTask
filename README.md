@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # eTask – Todo Management App
 
 eTask is a simple and responsive todo management application built with React. It allows users to organize daily tasks by adding, editing, deleting, and marking todos as completed. Todos are saved in the browser's Local Storage, so they remain available after the page is refreshed.
